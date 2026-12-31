@@ -1,0 +1,14 @@
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\bin\Debug\net10.0\Csharppractice.exe
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\bin\Debug\net10.0\Csharppractice.deps.json
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\bin\Debug\net10.0\Csharppractice.runtimeconfig.json
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\bin\Debug\net10.0\Csharppractice.dll
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\bin\Debug\net10.0\Csharppractice.pdb
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.AssemblyInfoInputs.cache
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.AssemblyInfo.cs
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.csproj.CoreCompileInputs.cache
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.dll
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\refint\Csharppractice.dll
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.pdb
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\Csharppractice.genruntimeconfig.cache
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\Csharppractice\obj\Debug\net10.0\ref\Csharppractice.dll
