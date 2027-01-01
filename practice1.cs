@@ -1,5 +1,6 @@
 //Two Sum in C
 using System;
+using System.Runtime.InteropServices.Marshalling;
 
 public class TwoSum
 {
@@ -32,12 +33,20 @@ public class TwoSum
 
         }
 
+        Console.WriteLine("Your array elements is:");
+
         //Displaying Array
         for (int j = 0; j < arraySz; j++)
         {
+            
+            Console.Write(array[j]); //array input
+            Console.Write(" "); //WhiteLine
 
-            Console.WriteLine(array[j]); //array input
         }
+
+        
+
+        
         
     }
 
