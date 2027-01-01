@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MasseyServicesPractice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87b0abf95594d93b91514bd2dfdd8c3344716602")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+477e0e8372d9793884b24851b4ddaa06a9d174cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("MasseyServicesPractice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MasseyServicesPractice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
