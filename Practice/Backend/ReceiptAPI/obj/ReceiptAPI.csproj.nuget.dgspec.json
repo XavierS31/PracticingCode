@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\ReceiptAPI.csproj": {}
+    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\ReceiptAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\ReceiptAPI.csproj": {
+    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\ReceiptAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\ReceiptAPI.csproj",
+        "projectUniqueName": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\ReceiptAPI.csproj",
         "projectName": "ReceiptAPI",
-        "projectPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\ReceiptAPI.csproj",
+        "projectPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\ReceiptAPI.csproj",
         "packagesPath": "C:\\Users\\NewProfile\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\obj\\",
+        "outputPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\NewProfile\\AppData\\Roaming\\NuGet\\NuGet.Config"

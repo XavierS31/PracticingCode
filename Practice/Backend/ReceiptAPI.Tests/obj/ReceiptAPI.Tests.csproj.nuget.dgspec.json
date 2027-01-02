@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj": {}
+    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj": {
+    "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
         "projectName": "ReceiptAPI.Tests",
-        "projectPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
+        "projectPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
         "packagesPath": "C:\\Users\\NewProfile\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\obj\\",
+        "outputPath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\NewProfile\\AppData\\Roaming\\NuGet\\NuGet.Config"

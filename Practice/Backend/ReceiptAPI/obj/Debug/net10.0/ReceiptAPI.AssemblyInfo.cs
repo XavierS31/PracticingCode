@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReceiptAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26d83605c4b290bd7e6c44c886b492a22222aebe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+870f46d3b87d30f4d834d0ba00a341874c4b21eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReceiptAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReceiptAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

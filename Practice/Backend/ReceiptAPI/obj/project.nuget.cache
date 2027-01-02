@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GJbYwTP/jus=",
+  "dgSpecHash": "eOIMrt3KAkg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI\\ReceiptAPI.csproj",
+  "projectFilePath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI\\ReceiptAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NewProfile\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
     "C:\\Users\\NewProfile\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"

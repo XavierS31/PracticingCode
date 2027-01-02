@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "eZ17w5SRuMU=",
+  "dgSpecHash": "GcTiahc9zSU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\Backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
+  "projectFilePath": "C:\\Users\\NewProfile\\Desktop\\MasseyServicesPractice\\Practice\\backend\\ReceiptAPI.Tests\\ReceiptAPI.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NewProfile\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\NewProfile\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
