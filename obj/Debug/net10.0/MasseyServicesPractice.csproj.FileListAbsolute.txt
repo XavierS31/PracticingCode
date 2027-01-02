@@ -8,10 +8,6 @@ C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\MasseyServi
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\MasseyServicesPractice.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\appsettings.json
-C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Csharppractice\bin\Debug\net10.0\Csharppractice.deps.json
-C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Csharppractice\bin\Debug\net10.0\Csharppractice.runtimeconfig.json
-C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Csharppractice\obj\Csharppractice.csproj.nuget.dgspec.json
-C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Csharppractice\obj\project.assets.json
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Matrix\bin\Debug\net10.0\Matrix.deps.json
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Matrix\bin\Debug\net10.0\Matrix.runtimeconfig.json
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\bin\Debug\net10.0\Matrix\obj\Matrix.csproj.nuget.dgspec.json
@@ -53,3 +49,4 @@ C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\refint\Mass
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\MasseyServicesPractice.pdb
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\MasseyServicesPractice.genruntimeconfig.cache
 C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\ref\MasseyServicesPractice.dll
+C:\Users\NewProfile\Desktop\MasseyServicesPractice\obj\Debug\net10.0\MasseyServicesPractice.sourcelink.json

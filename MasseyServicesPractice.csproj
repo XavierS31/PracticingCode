@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Matrix\**\*.cs;Csharppractice\**\*.cs;practice.cs;practice1.cs" />
+    <Compile Remove="Matrix\**\*.cs;Csharppractice\**\*.cs;FundamentalsC#\**\*.cs;practice.cs;practice1.cs;receipt.cs;receiptObjects.cs;receiptObjects2.cs" />
   </ItemGroup>
 
   <ItemGroup>
