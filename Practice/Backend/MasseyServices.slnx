@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ReceiptAPI.Tests/ReceiptAPI.Tests.csproj" />
+  <Project Path="ReceiptAPI/ReceiptAPI.csproj" />
+</Solution>
